@@ -7,7 +7,7 @@ mod storage;
 use crate::storage::{page::Page, relation::Relation};
 
 fn main() -> std::io::Result<()> {
-    let rel = Relation::new("users", "test/data/users.tbl");
+    let rel = Relation::new("users", "testing/data/users.tbl");
 
     let mut page = Page::new();
     page.data[0..4].copy_from_slice(&[1, 2, 3, 4]);
