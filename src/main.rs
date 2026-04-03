@@ -2,6 +2,8 @@
 
 #![allow(dead_code)]
 
+mod access;
+mod include;
 mod storage;
 
 use crate::storage::{page::Page, relation::Relation};
